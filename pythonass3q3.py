@@ -1,0 +1,6 @@
+x=input("enter a first number: ")
+y=input("enter a second number: ")
+print(type(x))
+print(type(y))
+addition=int(x)+int(y)
+print( addition)
